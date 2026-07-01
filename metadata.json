@@ -1,0 +1,6 @@
+{
+  "name": "B Compass AI",
+  "description": "B Corp 新标准切换与再认证证据管理 Agent。提供新标准适用要求诊断、历史证据梳理、自动分类映射、差距与风险分析、跨部门整改任务 Roadmap 与进度可视化，助企业从容应对再认证压力。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
